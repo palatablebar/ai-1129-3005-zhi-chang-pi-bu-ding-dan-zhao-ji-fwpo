@@ -1,0 +1,458 @@
+{
+  "records": [
+    {
+      "code": "A28",
+      "title": "三车间喷气J210",
+      "description": "平纹 细旦 轻薄 门幅",
+      "group": "三车间",
+      "measures": [
+        210,
+        8,
+        2
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 88,
+      "observations": 7,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 10,
+        "setup": 2,
+        "spare": 4
+      }
+    },
+    {
+      "code": "A64",
+      "title": "二车间喷气J190",
+      "description": "平纹 细旦 长丝 小批",
+      "group": "二车间",
+      "measures": [
+        190,
+        6,
+        5
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 84,
+      "observations": 8,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 7,
+        "setup": 3,
+        "spare": 6
+      }
+    },
+    {
+      "code": "A10",
+      "title": "三车间喷气J180",
+      "description": "平纹 细旦 轻薄 门幅",
+      "group": "三车间",
+      "measures": [
+        180,
+        14,
+        5
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 78,
+      "observations": 4,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 0,
+        "setup": 0,
+        "spare": 2
+      }
+    },
+    {
+      "code": "A18",
+      "title": "一车间喷气J170",
+      "description": "平纹 细旦 标准幅",
+      "group": "一车间",
+      "measures": [
+        170,
+        5,
+        2
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 97,
+      "observations": 4,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 3,
+        "setup": 4,
+        "spare": 6
+      }
+    },
+    {
+      "code": "A58",
+      "title": "旧区喷气J230",
+      "description": "平纹 细旦 坯布",
+      "group": "旧区",
+      "measures": [
+        230,
+        19,
+        3
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 90,
+      "observations": 7,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 8,
+        "setup": 2,
+        "spare": 4
+      }
+    },
+    {
+      "code": "A89",
+      "title": "试织喷气J240",
+      "description": "平纹 细旦 展样",
+      "group": "二车间",
+      "measures": [
+        240,
+        3,
+        2
+      ],
+      "permits": [
+        "喷气",
+        "整经未齐"
+      ],
+      "grade": 96,
+      "observations": 4,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 10,
+        "setup": 3,
+        "spare": 2
+      }
+    },
+    {
+      "code": "Y35",
+      "title": "粗斜纹剑杆机",
+      "description": "斜纹 粗纱 重磅",
+      "group": "南区",
+      "measures": [
+        220,
+        9,
+        3
+      ],
+      "permits": [
+        "剑杆"
+      ],
+      "grade": 85,
+      "observations": 5,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 9,
+        "setup": 1,
+        "spare": 1
+      }
+    },
+    {
+      "code": "A37",
+      "title": "一期改装喷气台",
+      "description": "平纹 细旦 坯布 长丝",
+      "group": "一车间",
+      "measures": [
+        220,
+        10,
+        1
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 83,
+      "observations": 5,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 12,
+        "setup": 2,
+        "spare": 5
+      }
+    },
+    {
+      "code": "A28",
+      "title": "三车间喷气J210",
+      "description": "平纹 细旦 轻薄 门幅",
+      "group": "三车间",
+      "measures": [
+        210,
+        8,
+        2
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 91,
+      "observations": 7,
+      "effective": [
+        110,
+        205
+      ],
+      "recorded": 116,
+      "revision": 2,
+      "readers": [],
+      "facts": {
+        "reed_loss": 10,
+        "setup": 2,
+        "spare": 4
+      }
+    },
+    {
+      "code": "A28",
+      "title": "三车间喷气J210",
+      "description": "平纹 细旦 轻薄 门幅",
+      "group": "三车间",
+      "measures": [
+        210,
+        8,
+        2
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 88,
+      "observations": 7,
+      "effective": [
+        110,
+        205
+      ],
+      "recorded": 138,
+      "revision": 3,
+      "readers": [],
+      "facts": {
+        "reed_loss": 10,
+        "setup": 2,
+        "spare": 4
+      },
+      "withdrawn": true
+    },
+    {
+      "code": "ARC-A64",
+      "title": "归档 二车间喷气J190",
+      "description": "平纹 细旦 长丝 小批",
+      "group": "二车间",
+      "measures": [
+        190,
+        6,
+        5
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 84,
+      "observations": 8,
+      "effective": [
+        0,
+        118
+      ],
+      "recorded": 4,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 7,
+        "setup": 3,
+        "spare": 6
+      }
+    },
+    {
+      "code": "RES-A10",
+      "title": "未授权 三车间喷气J180",
+      "description": "平纹 细旦 轻薄 门幅",
+      "group": "三车间",
+      "measures": [
+        180,
+        14,
+        5
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 78,
+      "observations": 4,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [
+        "archive"
+      ],
+      "facts": {
+        "reed_loss": 0,
+        "setup": 0,
+        "spare": 2
+      }
+    },
+    {
+      "code": "INCOMPLETE",
+      "title": "三车间喷气J180",
+      "description": "平纹 细旦 轻薄 门幅",
+      "group": "三车间",
+      "measures": [
+        null,
+        4
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 78,
+      "observations": 4,
+      "effective": [
+        30,
+        205
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 0,
+        "setup": 0,
+        "spare": 2
+      }
+    },
+    {
+      "code": "HOLD-A64",
+      "title": "预订 二车间喷气J190",
+      "description": "平纹 细旦 长丝 小批",
+      "group": "二车间",
+      "measures": [
+        190,
+        6,
+        5
+      ],
+      "permits": [
+        "喷气"
+      ],
+      "grade": 84,
+      "observations": 8,
+      "effective": [
+        30,
+        125
+      ],
+      "recorded": 38,
+      "revision": 1,
+      "readers": [],
+      "facts": {
+        "reed_loss": 7,
+        "setup": 3,
+        "spare": 6
+      },
+      "reservations": [
+        [
+          123,
+          125
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "baseline",
+      "label": "本班常规单",
+      "request": {
+        "query": "平纹 细旦",
+        "as_of": 120,
+        "limit": 3
+      },
+      "judgments": {
+        "A28": 3,
+        "A64": 2,
+        "A10": 2,
+        "A18": 0,
+        "A58": 0,
+        "A89": 0,
+        "Y35": 0,
+        "A37": 1
+      }
+    },
+    {
+      "id": "exception",
+      "label": "准入条件异常",
+      "request": {
+        "query": "平纹 细旦",
+        "as_of": 120,
+        "limit": 3,
+        "essentials": [
+          "缺失的补充验收章"
+        ]
+      },
+      "judgments": {}
+    },
+    {
+      "id": "late",
+      "label": "变更后交接",
+      "request": {
+        "query": "平纹 细旦",
+        "as_of": 144,
+        "limit": 2
+      },
+      "judgments": {
+        "A28": 3,
+        "A64": 2,
+        "A10": 2,
+        "A18": 0,
+        "A58": 0,
+        "A89": 0,
+        "Y35": 0,
+        "A37": 1
+      }
+    }
+  ]
+}
